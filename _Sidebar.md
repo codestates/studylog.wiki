@@ -1,18 +1,18 @@
 # Home
-- [project소개](https://github.com/codestates/ShareBox/wiki)
+- [project소개](https://github.com/codestates/studylog/wiki)
 
 # TEAM
-- [Team Introduction](https://github.com/codestates/ShareBox/wiki/Team-Introduction) 
-- [Team Rule](https://github.com/codestates/ShareBox/wiki/Team-Rule)
+- [Team Introduction](https://github.com/codestates/studylog/wiki/Team-Introduction) 
+- [Team Rule](https://github.com/codestates/studylog/wiki/Team-Rule)
 
 # PLAN
 
-- [Requirements](https://github.com/codestates/ShareBox/wiki/Requirements)
-- [DB schema](https://github.com/codestates/ShareBox/wiki/DB-Schema)
-- [API](https://github.com/codestates/ShareBox/wiki/API)
-- [Wireframe](https://github.com/codestates/ShareBox/wiki/Wireframe)
-- [UIDesign](https://github.com/codestates/ShareBox/wiki/UI-Design)
-- [Final App View](https://github.com/codestates/ShareBox/wiki/Final-App-View)
+- [Requirements](https://github.com/codestates/studylog/wiki/Requirements)
+- [DB schema](https://github.com/codestates/studylog/wiki/DB-Schema)
+- [API](https://github.com/codestates/studylog/wiki/API)
+- [Wireframe](https://github.com/codestates/studylog/wiki/Wireframe)
+- [UIDesign](https://github.com/codestates/studylog/wiki/UI-Design)
+- [Final App View](https://github.com/codestates/studylog/wiki/Final-App-View)
 
 # STACK
-- [Stack](https://github.com/codestates/ShareBox/wiki/Stack)
+- [Stack](https://github.com/codestates/studylog/wiki/Stack)
