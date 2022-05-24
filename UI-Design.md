@@ -33,30 +33,31 @@
 
 <details markdown="7">
 <summary>공부방 목록</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170006310-9a6c3539-faea-42b6-8d00-9a12ac89c25f.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011436-c89e724b-a0f1-4dc7-b8dd-1ebd249cb186.png"/>
 </details>
 
 <details markdown="8">
 <summary>공부방 생성</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170006421-7224a5f7-70b2-4296-af8c-d4ffbcde70ae.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011517-519acdf7-8d74-46f9-8915-7bdb238587e1.png"/>
 </details>
 
 <details markdown="9">
 <summary>화상 채팅</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170006564-087aa1e1-1541-4be5-95a8-012fd038f4ab.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011592-fcbccef3-ce45-4ca5-80fa-236508d4dff6.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011648-c0bd3b75-1dc5-4cbc-9137-83e3d604ccc4.png"/>
 </details>
 
 <details markdown="10">
 <summary>Study To-Do</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170006768-6cd2e5a7-f59e-4f06-ae05-fc1b03dbe945.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011763-522e6faa-3c03-45ae-85f7-69e5f6fd7f75.png"/>
 </details>
 
 <details markdown="11">
 <summary>나의 공부</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170006855-7154170a-da8d-438c-8f7a-66af5e9ebe40.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011839-df167d05-89df-4e7d-bfaa-f044bfae55b2.png"/>
 </details>
 
 <details markdown="12">
 <summary>관련 모달</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170007028-2d263584-1cb2-4f6d-a221-c3d99c5e23c1.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011963-79e33a72-a688-4b31-b413-343d8b2c6bfb.png"/>
 </details>
