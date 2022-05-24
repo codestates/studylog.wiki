@@ -17,8 +17,8 @@
 
 <details markdown="4">
 <summary>내 정보</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170010859-7ebeb9f7-103d-4631-a2a9-04fa8c5e02f7.png"/>
- <img src="https://user-images.githubusercontent.com/92367032/170010987-3a0b83f8-fcd9-41e0-907d-43d1af3167e2.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170150747-c4f3728f-973c-46e2-a717-f851e432a28d.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170150751-dcef75f9-d4aa-48ea-86a2-fe1bb85af391.png"/>
 </details>
 
 <details markdown="5">
