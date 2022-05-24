@@ -1,4 +1,4 @@
-[Client] Bare-minimum
+# [Client] Bare-minimum
 
 - 랜딩페이지 구현
 
@@ -46,7 +46,7 @@ Recharts를 이용한 그래프 표현
 
 반응형 웹페이지 구성
 
-- [Server] Bare-minimum
+# [Server] Bare-minimum
 
 API 관련 기능 구현
 
