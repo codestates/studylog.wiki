@@ -49,12 +49,12 @@
 
 <details markdown="10">
 <summary>Study To-Do</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170011763-522e6faa-3c03-45ae-85f7-69e5f6fd7f75.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170150441-b097713c-8edf-4cc4-933e-c316c2b4523e.png"/>
 </details>
 
 <details markdown="11">
 <summary>나의 공부</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170011839-df167d05-89df-4e7d-bfaa-f044bfae55b2.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170150511-2b545048-52db-4e76-81a3-69d3f9cf1751.png"/>
 </details>
 
 <details markdown="12">
