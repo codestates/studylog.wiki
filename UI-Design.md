@@ -28,7 +28,7 @@
 
 <details markdown="6">
 <summary>PWD 찾기</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170011164-4590febe-ed32-434c-b223-07b98f7c98b5.png"/>
+ ![studylog (3)](https://user-images.githubusercontent.com/48144688/170149529-e67c3f29-5669-41b8-9ea1-8de773e3f21b.jpg)
 </details>
 
 <details markdown="7">
