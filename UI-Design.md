@@ -12,22 +12,23 @@
 
 <details markdown="3">
 <summary>로그인</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170005773-1f60cfc6-3252-4b4e-9d02-e059bfcbb8ff.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170010800-181ffba6-b36e-41f1-8851-2f37cf2f596b.png"/>
 </details>
 
 <details markdown="4">
 <summary>내 정보</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170005895-50f451a1-8b2d-4192-84c1-cab33bf8804c.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170010859-7ebeb9f7-103d-4631-a2a9-04fa8c5e02f7.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170010987-3a0b83f8-fcd9-41e0-907d-43d1af3167e2.png"/>
 </details>
 
 <details markdown="5">
 <summary>ID 찾기</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170006034-41b115f5-48e6-42cf-9ba8-0d4fa9da42af.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011086-2e7ed0bb-2373-49fc-849d-d1c1904b2b24.png"/>
 </details>
 
 <details markdown="6">
 <summary>PWD 찾기</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170006144-e4f3960b-78ad-490b-abba-45c93cea3315.png"/>
+ <img src="https://user-images.githubusercontent.com/92367032/170011164-4590febe-ed32-434c-b223-07b98f7c98b5.png"/>
 </details>
 
 <details markdown="7">
