@@ -54,7 +54,9 @@ DB / 스키마
 
 HTTPS 배포
 
-- Advanced
+비회원일 시 채팅창 입장 및 채팅
+
+# Advanced
 
 채팅 socket.io 통신 구현
 
@@ -62,7 +64,7 @@ HTTPS 배포
 
 특정 유저 화면 고정(확대)
 
-- Nightmare
+# Nightmare
 스터디룸 참가자 개인별 뮤트
 
 사용자간 친구 기능 구현
