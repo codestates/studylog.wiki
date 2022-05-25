@@ -1,4 +1,4 @@
-StudyLog소개
+# :pencil2: StudyLog
 
 > studylog는 온라인 모각공(모여서 각자 공부) 플랫폼 입니다.
 >
@@ -9,7 +9,7 @@ StudyLog소개
 > 공부시간을 기록하여 확인:white_check_mark: 할 수 있습니다.
 
 
-기능
+# :gear: 기능
 
 > 화상으로 거리에 상관없이 팀원과 공부할 수 있습니다.
 >
