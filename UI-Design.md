@@ -51,7 +51,7 @@
 
 <details markdown="10">
 <summary>Study To-Do</summary>
- <img src="https://user-images.githubusercontent.com/48144688/170150441-b097713c-8edf-4cc4-933e-c316c2b4523e.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170151192-7cdacdfa-8340-4069-b5e8-2524a642bd1b.png"/>
 </details>
 
 <details markdown="11">
