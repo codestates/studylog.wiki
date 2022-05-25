@@ -8,6 +8,7 @@
 * Stack: Node.js, JavaScript, Express, Mysql, Nodemon, AWS(S3, EC2, RDS)
 * Contributions:
   * accesstoken만료시 token 재생성
+  * Oauth 기능
   * 로그인 API 작성
   * 회원 가입 API 작성
   * 아이디 중복체크 API 작성
