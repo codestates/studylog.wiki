@@ -45,7 +45,8 @@
 <details markdown="9">
 <summary>화상 채팅</summary>
  <img src="https://user-images.githubusercontent.com/92367032/170011592-fcbccef3-ce45-4ca5-80fa-236508d4dff6.png"/>
- <img src="https://user-images.githubusercontent.com/92367032/170011648-c0bd3b75-1dc5-4cbc-9137-83e3d604ccc4.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170150998-b95aa3a4-f804-442f-9ac1-ba6fc410d68b.png"/>
+
 </details>
 
 <details markdown="10">
