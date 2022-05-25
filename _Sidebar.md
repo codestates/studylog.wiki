@@ -1,5 +1,5 @@
 # Home
-- [Home](https://github.com/codestates/studylog/wiki)
+- [소개](https://github.com/codestates/studylog/wiki)
 
 # TEAM
 - [Team Introduction](https://github.com/codestates/studylog/wiki/Team-Introduction) 
