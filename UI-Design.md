@@ -61,5 +61,5 @@
 
 <details markdown="12">
 <summary>관련 모달</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170011963-79e33a72-a688-4b31-b413-343d8b2c6bfb.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170151422-cc0c4dff-d737-4342-bcba-95137e48fec7.png"/>
 </details>
