@@ -34,12 +34,12 @@
 
 <details markdown="7">
 <summary>공부방 목록</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170011436-c89e724b-a0f1-4dc7-b8dd-1ebd249cb186.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170431250-2192c529-3ccd-4adf-a665-f115b1cfc946.png"/>
 </details>
 
 <details markdown="8">
 <summary>공부방 생성</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170011517-519acdf7-8d74-46f9-8915-7bdb238587e1.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170431095-a73f9a6c-5b28-4c26-9c6d-55a77726ddf8.png"/>
 </details>
 
 <details markdown="9">
