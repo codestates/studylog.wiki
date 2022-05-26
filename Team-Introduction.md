@@ -3,6 +3,7 @@
 백엔드
 * Stack: Node.js, JavaScript, Express, Mysql, Nodemon, AWS(S3, EC2, RDS)
 * Contributions:
+  * 로그 아웃 API 작성
   * 회원 가입/수정시 인증메일 API
   * 회원정보수정 API
   * 회원탈퇴 API
@@ -19,7 +20,6 @@
   * 로그인 API 작성
   * 회원 가입 API 작성
   * 아이디 중복체크 API 작성
-  * 로그 아웃 API 작성
   * 아이디 찾기 API 작성
   * 비밀번호 찾기 API 작성
   * 비밀번호 찾기 인증메일 API 작성
