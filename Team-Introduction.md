@@ -1,7 +1,14 @@
 # 채희찬 - 팀장
 
 백엔드
-
+* Stack: Node.js, JavaScript, Express, Mysql, Nodemon, AWS(S3, EC2, RDS)
+* Contributions:
+  * 회원 가입/수정시 인증메일 API
+  * 회원정보수정 API
+  * 회원탈퇴 API
+  * todo 목록보여주기 API
+  * todo 생성, 수정, 삭제 API
+  * 공부기록 그래프 그릴 데이터 API
 # 이승재
 
 백엔드
