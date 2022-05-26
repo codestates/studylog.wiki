@@ -7,7 +7,7 @@
 
 <details markdown="2">
 <summary>회원 가입</summary>
- <img src="https://user-images.githubusercontent.com/48144688/170150842-c9765951-999c-4fd6-aeae-60f62872246a.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170428295-7b817d2f-86ad-4700-86bd-93a3ce151827.png"/>
 
 </details>
 
