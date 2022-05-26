@@ -1,35 +1,37 @@
 <details markdown="1">
 <summary>Landing Page</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170010093-1a52fa1d-3335-4235-839a-7e8ffd441e4c.png"/>
- <img src="https://user-images.githubusercontent.com/92367032/170010192-01ed676c-3ccf-4cd3-935e-e277caaab9bd.png"/>
- <img src="https://user-images.githubusercontent.com/92367032/170010513-c3815258-a844-4128-8ebb-0a16d0bad03e.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170432352-0783ca21-09ff-4234-b5fb-980f23af820c.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170432362-61cde06a-67ff-44e8-9e20-2b9ca57400d2.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170432369-d357e16e-8ff9-4d7a-a8ec-42178135bc8e.png"/>
+
 </details>
 
 <details markdown="2">
 <summary>회원 가입</summary>
  <img src="https://user-images.githubusercontent.com/48144688/170428295-7b817d2f-86ad-4700-86bd-93a3ce151827.png"/>
-
 </details>
 
 <details markdown="3">
 <summary>로그인</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170010800-181ffba6-b36e-41f1-8851-2f37cf2f596b.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170432044-26e83174-1ced-4d5b-b175-52b0f8e8b05a.png"/>
+
 </details>
 
 <details markdown="4">
 <summary>내 정보</summary>
- <img src="https://user-images.githubusercontent.com/48144688/170150747-c4f3728f-973c-46e2-a717-f851e432a28d.png"/>
- <img src="https://user-images.githubusercontent.com/48144688/170150751-dcef75f9-d4aa-48ea-86a2-fe1bb85af391.png"/>
+
+ <img src="https://user-images.githubusercontent.com/48144688/170432105-c8b9837c-95a1-4f1e-973e-aba5b10096ce.png"/>
+
 </details>
 
 <details markdown="5">
 <summary>ID 찾기</summary>
- <img src="https://user-images.githubusercontent.com/92367032/170011086-2e7ed0bb-2373-49fc-849d-d1c1904b2b24.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170431501-f7160ea0-bb38-4b27-986c-e8f962af5344.png"/>
 </details>
 
 <details markdown="6">
 <summary>PWD 찾기</summary>
- <img src="https://user-images.githubusercontent.com/48144688/170150251-01af4d9f-b70e-4891-baf9-be5703ee12cf.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170431520-4b159031-dc85-49a7-8044-42eccfecc52b.png"/>
 </details>
 
 <details markdown="7">
