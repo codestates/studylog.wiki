@@ -51,15 +51,17 @@
 
 <details markdown="10">
 <summary>Study To-Do</summary>
- <img src="https://user-images.githubusercontent.com/48144688/170151192-7cdacdfa-8340-4069-b5e8-2524a642bd1b.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170430680-b49a7fc6-247d-47db-83f3-8878b03b7b85.png"/>
 </details>
 
 <details markdown="11">
 <summary>나의 공부</summary>
- <img src="https://user-images.githubusercontent.com/48144688/170150511-2b545048-52db-4e76-81a3-69d3f9cf1751.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170430642-7d132f75-2c26-4547-951c-94d6128ea24f.png"/>
+
 </details>
 
 <details markdown="12">
 <summary>관련 모달</summary>
- <img src="https://user-images.githubusercontent.com/48144688/170151479-b480f791-a846-4922-9111-eff866209260.png"/>
+ <img src="https://user-images.githubusercontent.com/48144688/170430483-9afefb1d-f042-4996-8fb3-981ebd038c3e.png"/>
+
 </details>
