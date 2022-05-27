@@ -1,1 +1,1 @@
-https://undefined-313.gitbook.io/studylog/
+https://app.gitbook.com/o/Crw7XtjhVQsmMJtpQ4B1/s/4WCn0oCOscPXIxTKAPcG/
