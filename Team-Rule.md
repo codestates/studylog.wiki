@@ -68,9 +68,8 @@ change API arguments //본문
 
 # PR 형식
 제목에 대문자를 사용
+
 제목을 마침표 사용 X
-제목에 명령법(imperative mood) 사용
-오타 수정 = Fix typo
 
 PR 제목
 ```
