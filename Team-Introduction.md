@@ -44,5 +44,14 @@
 # 최윤석
 
 프론트엔드
+* Stack: Node.js, JavaScript, Nodemon, Redux, HTML, CSS, React
+* Contributions:
+  * 회원가입 
+  * 로그인 
+  * 마이 페이지 
+  * To do list , 칸반 보드
+  * Drag & Drop
+  * 화상 채팅방 
+  * 화상 채팅방 내부 채팅기능 
 
 
