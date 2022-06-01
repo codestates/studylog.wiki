@@ -28,6 +28,16 @@
 # 조희동
 
 프론트엔드
+* Stack: Node.js, JavaScript, Nodemon, Redux, HTML, CSS, React
+* Contributions:
+  * 회원탈퇴 기능
+  * 로그아웃 기능
+  * 아이디 찾기 기능
+  * 인증번호를 받을 수 있는 이메일 인증을 통한 비밀번호 찾기 기능
+  * 네비바 구현
+  * 공부방 목록 구현
+  * 페이지네이션 기능 구현
+
 
 # 최윤석
 
