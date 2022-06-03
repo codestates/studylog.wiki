@@ -53,6 +53,8 @@ change API arguments //본문
 ```
 [feat] : 새로운 기능 추가 (수정도 여기에 쓸 것)
 
+[merge] : 파일 머지
+
 [fix] : 버그 수정
 
 [docs] : 문서 수정
