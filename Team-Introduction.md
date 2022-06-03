@@ -20,7 +20,7 @@
   * Google Oauth token 생성 기능
     * 서버는 클라이언트에서 주어진 인증코드를 Google server로 POST 요청 보냄
     * 서버는 Google server에서 Access token과 Refresh token을 응답으로 받음
-    * 서버는 응답으로 받은 token을 클라이이언트에 보냄
+    * 서버는 응답으로 받은 token을 클라이이언트로 보냄
   * 로그인 API 작성
     * 데이터베이스에 등록된 유저 찾기 기능
     * Access token과 Refresh token 생성 기능
