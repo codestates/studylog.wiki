@@ -18,7 +18,7 @@
 * Contributions:
   * accesstoken만료시 token 재생성
   * Google Oauth token 생성 기능
-    * 서버는 클라이언트에서 주어진 인증코드를 Google server로 GET 요청 보냄
+    * 서버는 클라이언트에서 주어진 인증코드를 Google server로 POST 요청 보냄
     * 서버는 Google server에서 Access token과 Refresh token을 응답으로 받음
     * 서버는 응답으로 받은 token을 클라이이언트에 보냄
   * 로그인 API 작성
