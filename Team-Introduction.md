@@ -17,11 +17,19 @@
 * Stack: Node.js, JavaScript, Express, Mysql, Nodemon, AWS(S3, EC2, RDS)
 * Contributions:
   * accesstoken만료시 token 재생성
-  * Oauth 기능
+  * Google Oauth token 생성 기능
+    * 서버는 클라이언트에서 주어진 인증코드를 Google server로 GET 요청 보냄
+    * 서버는 Google server에서 Access token과 Refresh token을 응답으로 받음
+    * 서버는 응답으로 받은 token을 클라이이언트에 보냄
   * 로그인 API 작성
+    * 데이터베이스에 등록된 유저 찾기 기능
+    * Access token과 Refresh token 생성 기능
   * 회원 가입 API 작성
+    * 인증 메일을 통해 데이터베이스에 저장된 인증 내역과 회원가입 페이지에 작성한 유저의 정보를 비교하여 가입
   * 아이디 중복체크 API 작성
+    * 데이터베이스에 동일한 아이디를 가진 유저를 찾아보고 없으면 아이디 허용 메세지 응답
   * 아이디 찾기 API 작성
+    * 아이디 찾기 페이지에 작성한 이메일과 데이터베이스에 등록된 이메일을 가진 유저를 찾아보고 존재한다면 유저의 아이디를 응답
   * 비밀번호 찾기 API 작성
   * 비밀번호 찾기 인증메일 API 작성
   * 공부방 목록 - 페이지네이션 API 작성
