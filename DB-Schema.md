@@ -7,10 +7,17 @@ Table users as U {
   id int [pk, increment] // auto-increment
   userId varchar [not null]
   email varchar [not null]
-  password varchar [not null]
+  password varchar
   profile image
-  createdAt timestamp 
-  updatedAt timestamp
+  createdAt timestamp [not null, default: `now()`]
+  updatedAt timestamp [not null, default: `now()`]
+}
+
+Table token{
+  id int [pk, increment] // auto-increment
+  refreshToken varchar
+  createdAt timestamp [not null, default: `now()`]
+  updatedAt timestamp [not null, default: `now()`]
 }
 
 Table rooms {
@@ -39,9 +46,7 @@ Table logs {
 Table todos {
   id int [pk, increment]
   userId int [not null]
-  todo boolean [not null]
-  progress boolean [not null]
-  done boolean [not null]
+  type varchar [not null]
   content varchar
   createdAt timestamp [not null, default: `now()`]
   updatedAt timestamp [not null, default: `now()`]
@@ -55,6 +60,15 @@ Table chats {
   createdAt timestamp [not null, default: `now()`]
   updatedAt timestamp [not null, default: `now()`]
 }
+
+TABLE auth {
+  id int [pk, increment]
+  certNum varchar [not null]
+  email varchar [not null]
+  verification Boolean [not null, default: false]
+  createdAt timestamp [not null, default: `now()`]
+}
+
 // Creating references
 // You can also define relaionship separately
 // > many-to-one; < one-to-many; - one-to-one
@@ -63,4 +77,5 @@ Ref: users.id < chats.userId
 Ref: rooms.id < chats.roomId
 Ref: users.id < todos.userId
 Ref: users.id - logs.id
+Ref: users.id - token.id
 ```
