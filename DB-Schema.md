@@ -1,6 +1,6 @@
 studylog URL: https://dbdiagram.io/d/628d72c0f040f104c18e4a9f
 
-![스크린샷, 2022-05-25 11-08-29](https://user-images.githubusercontent.com/92367032/170164548-a1db1173-1b84-4a04-9907-82a8a6890293.png)
+![스크린샷, 2022-06-06 11-28-47](https://user-images.githubusercontent.com/92367032/172084640-478cb4b1-b900-4757-91bc-26839cdf6f5b.png)
 
 ```
 Table users as U {
