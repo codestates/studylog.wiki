@@ -1,81 +1,65 @@
-studylog URL: https://dbdiagram.io/d/628d72c0f040f104c18e4a9f
+CREATE TABLE `users` (
+  `id` int PRIMARY KEY AUTO_INCREMENT,
+  `userId` varchar(255) NOT NULL,
+  `email` varchar(255) NOT NULL,
+  `password` varchar(255),
+  `profile` image,
+  `roomId` int,
+  `refreshToken` varchar(255),
+  `createdAt` timestamp NOT NULL DEFAULT (now()),
+  `updatedAt` timestamp NOT NULL DEFAULT (now())
+);
 
-![스크린샷, 2022-06-06 11-28-47](https://user-images.githubusercontent.com/92367032/172084640-478cb4b1-b900-4757-91bc-26839cdf6f5b.png)
+CREATE TABLE `rooms` (
+  `id` int PRIMARY KEY AUTO_INCREMENT,
+  `title` varchar(255) NOT NULL,
+  `roomCurrent` tinyint NOT NULL,
+  `content` varchar(255) NOT NULL,
+  `createdAt` timestamp NOT NULL DEFAULT (now()),
+  `updatedAt` timestamp NOT NULL DEFAULT (now())
+);
 
-```
-Table users as U {
-  id int [pk, increment] // auto-increment
-  userId varchar [not null]
-  email varchar [not null]
-  password varchar
-  profile image
-  createdAt timestamp [not null, default: `now()`]
-  updatedAt timestamp [not null, default: `now()`]
-}
+CREATE TABLE `userroom` (
+  `id` int,
+  `userId` int,
+  `roomId` int
+);
 
-Table token{
-  id int [pk, increment] // auto-increment
-  refreshToken varchar
-  createdAt timestamp [not null, default: `now()`]
-  updatedAt timestamp [not null, default: `now()`]
-}
+CREATE TABLE `logs` (
+  `id` int PRIMARY KEY AUTO_INCREMENT,
+  `mon` int,
+  `tue` int,
+  `wed` int,
+  `thu` int,
+  `fri` int,
+  `sat` int,
+  `sun` int,
+  `totalTime` int NOT NULL,
+  `createdAt` timestamp NOT NULL DEFAULT (now()),
+  `updatedAt` timestamp NOT NULL DEFAULT (now())
+);
 
-Table rooms {
-  id int [pk, increment] // auto-increment
-  title varchar [not null]
-  entry tinyint [not null]
-  content varchar [not null]
-  createdAt timestamp [not null, default: `now()`]
-  updatedAt timestamp [not null, default: `now()`]
-}
+CREATE TABLE `todos` (
+  `id` int PRIMARY KEY AUTO_INCREMENT,
+  `userId` int NOT NULL,
+  `type` varchar(255) NOT NULL,
+  `content` varchar(255),
+  `createdAt` timestamp NOT NULL DEFAULT (now()),
+  `updatedAt` timestamp NOT NULL DEFAULT (now())
+);
 
-Table logs {
-  id int [pk, increment]
-  mon int 
-  tue int 
-  wed int 
-  thu int 
-  fri int 
-  sat int 
-  sun int 
-  totalTime int [not null]
-  createdAt timestamp [not null, default: `now()`]
-  updatedAt timestamp [not null, default: `now()`]
-}
+CREATE TABLE `auth` (
+  `id` int PRIMARY KEY AUTO_INCREMENT,
+  `certNum` varchar(255) NOT NULL,
+  `email` varchar(255) NOT NULL,
+  `verification` Boolean NOT NULL DEFAULT false,
+  `createdAt` timestamp NOT NULL DEFAULT (now())
+);
 
-Table todos {
-  id int [pk, increment]
-  userId int [not null]
-  type varchar [not null]
-  content varchar
-  createdAt timestamp [not null, default: `now()`]
-  updatedAt timestamp [not null, default: `now()`]
-}
+ALTER TABLE `userroom` ADD FOREIGN KEY (`userId`) REFERENCES `users` (`id`);
 
-Table chats {
-  id int [pk, increment]
-  userId int [not null]
-  roomId int [not null]
-  message varchar
-  createdAt timestamp [not null, default: `now()`]
-  updatedAt timestamp [not null, default: `now()`]
-}
+ALTER TABLE `userroom` ADD FOREIGN KEY (`roomId`) REFERENCES `rooms` (`id`);
 
-TABLE auth {
-  id int [pk, increment]
-  certNum varchar [not null]
-  email varchar [not null]
-  verification Boolean [not null, default: false]
-  createdAt timestamp [not null, default: `now()`]
-}
+ALTER TABLE `todos` ADD FOREIGN KEY (`userId`) REFERENCES `users` (`id`);
 
-// Creating references
-// You can also define relaionship separately
-// > many-to-one; < one-to-many; - one-to-one
-
-Ref: users.id < chats.userId
-Ref: rooms.id < chats.roomId
-Ref: users.id < todos.userId
-Ref: users.id - logs.id
-Ref: users.id - token.id
-```
+ALTER TABLE `logs` ADD FOREIGN KEY (`id`) REFERENCES `users` (`id`);
