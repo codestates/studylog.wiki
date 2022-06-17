@@ -1,3 +1,6 @@
+
+![스크린샷, 2022-06-17 11-24-26](https://user-images.githubusercontent.com/48144688/174212498-2dadad5f-bfd9-402f-aa12-0dadbdfea8f2.png)
+
 ```jsx
 CREATE TABLE `users` (
   `id` int PRIMARY KEY AUTO_INCREMENT,
