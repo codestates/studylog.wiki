@@ -1,3 +1,4 @@
+```jsx
 CREATE TABLE `users` (
   `id` int PRIMARY KEY AUTO_INCREMENT,
   `userId` varchar(255) NOT NULL,
@@ -63,3 +64,4 @@ ALTER TABLE `userroom` ADD FOREIGN KEY (`roomId`) REFERENCES `rooms` (`id`);
 ALTER TABLE `todos` ADD FOREIGN KEY (`userId`) REFERENCES `users` (`id`);
 
 ALTER TABLE `logs` ADD FOREIGN KEY (`id`) REFERENCES `users` (`id`);
+```
