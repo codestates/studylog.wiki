@@ -15,4 +15,4 @@
 - [Final App View](https://github.com/codestates/studylog/wiki/Final-App-View)
 
 # STACK
-- [Stack](https://github.com/codestates/studylog/wiki/Stack)
+- [Stack & Architecture](https://github.com/codestates/studylog/wiki/Stack)
