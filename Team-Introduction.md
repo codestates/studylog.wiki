@@ -16,21 +16,18 @@
 백엔드
 * Stack: Node.js, JavaScript, Express, Mysql, Nodemon, AWS(S3, EC2, RDS)
 * Contributions:
-  <details>
-    <summary>accesstoken만료시 token 재생성</summary>
-      <div markdown="1">
+
+accesstoken만료시 token 재생성
+
       * Google Oauth나 자체 로그인시 생성한 Access token이 만료되었을때 Refresh token을 확인하여 Access token을 재생성
-      <div>
-      <div markdown="2">
+
       * 만약 Refresh token도 만료되었다면, 로그아웃 메세지를 클라이언트에 보냄
-      <div>
-    <summary>Google Oauth token 생성 기능</summary>
-      <div markdown="1">
+Google Oauth token 생성 기능
+
     * 서버는 클라이언트에서 주어진 인증코드를 Google server로 POST 요청 보냄
     * 서버는 Google server에서 Access token과 Refresh token을 응답으로 받음
     * 서버는 응답으로 받은 token을 클라이이언트로 보냄
-      <div>
-  </details>
+
   * 로그인 API 작성
     * 데이터베이스에 등록된 유저 찾기 기능
     * Access token과 Refresh token 생성 기능
