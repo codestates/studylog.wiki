@@ -3,13 +3,16 @@
 백엔드
 * Stack: Node.js, JavaScript, Express, Mysql, Nodemon, AWS(S3, EC2, RDS)
 * Contributions:
+
+  * 회원 가입 / 수정시 인증메일 API
+    * nodemailer 모듈을 이용하여 메일을 이용하여 인증하기 구현
+  * 회원정보수정 / 탈퇴 API
+    * 
   * 로그 아웃 API 작성
-  * 회원 가입/수정시 인증메일 API
-  * 회원정보수정 API
-  * 회원탈퇴 API
-  * todo 목록보여주기 API
-  * todo 생성, 수정, 삭제 API
-  * 공부기록 그래프 그릴 데이터 API
+  * todo 기능 구현
+    * 칸반보드로 활용하기 위한 todo API 구현
+  * 공부시간을 그래프로 보여주는 기능구현
+    * 공부방 접속시간과 종료시간을 DB에 요일별로 기록
 
 # 이승재
 
